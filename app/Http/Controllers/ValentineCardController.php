@@ -54,7 +54,7 @@ class ValentineCardController extends Controller
             return redirect('/')->with('error', 'Invalid code!');
         }
 
-        $card->increment('view_counts');
+        $card->increment('views_count');
 
         return view('card', compact('card'));
     }
